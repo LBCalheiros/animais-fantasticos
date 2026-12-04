@@ -1,0 +1,65 @@
+// Scroll Suave
+
+import initScrollSuave from "./modules/scroll-suave.js";
+
+initScrollSuave();
+
+// Animação ao Scroll
+
+import initScrollAnima from "./modules/scroll-animacao.js";
+
+initScrollAnima();
+
+// Accordion List
+
+import initAccordion from "./modules/accordion.js";
+
+initAccordion();
+
+// Animal tab
+
+import initTabNav from "./modules/tabnav.js";
+
+initTabNav();
+
+// Modal / Login
+
+import initModal from "./modules/modal.js";
+
+initModal();
+
+// Tooltip
+
+import initTooltip from "./modules/tooltip.js";
+
+initTooltip();
+
+// Dropdown Menu
+
+import initDropdownMenu from "./modules/dropdown-menu.js";
+
+initDropdownMenu();
+
+// Menu Mobile
+
+import initMenuMobile from "./modules/menu-mobile.js";
+
+initMenuMobile();
+
+// Date Object
+
+import initFuncionamento from "./modules/funcionamento.js";
+
+initFuncionamento();
+
+// Fetch Animais
+
+import initFetchAnimais from "./modules/fetch-animais.js";
+
+initFetchAnimais();
+
+// Fetch Bitcoin
+
+import initFetchBitcoin from "./modules/fetch-bitcoin.js";
+
+initFetchBitcoin();

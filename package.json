@@ -1,0 +1,19 @@
+{
+  "name": "animais-fantasticos",
+  "version": "1.0.0",
+  "main": "index.html",
+  "license": "ISC",
+  "scripts": {
+    "dev": "webpack --mode development -w",
+    "build": "webpack --mode production"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.5",
+    "@babel/plugin-transform-runtime": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
+    "babel-loader": "^10.1.1",
+    "eslint": "^10.16.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1"
+  }
+}
