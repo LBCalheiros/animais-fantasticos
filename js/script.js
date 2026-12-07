@@ -14,9 +14,11 @@ initScrollAnima();
 
 // Accordion List
 
-import initAccordion from "./modules/accordion.js";
+import Accordion from "./modules/accordion.js";
 
-initAccordion();
+const accordion = new Accordion(".js-accordion dt");
+
+accordion.init();
 
 // Animal tab
 
