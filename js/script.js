@@ -1,8 +1,10 @@
 // Scroll Suave
 
-import initScrollSuave from "./modules/scroll-suave.js";
+import ScrollSuave from "./modules/scroll-suave.js";
 
-initScrollSuave();
+const scrollSuave = new ScrollSuave('.js-menu a[href^="#"]');
+
+scrollSuave.init();
 
 // Animação ao Scroll
 
