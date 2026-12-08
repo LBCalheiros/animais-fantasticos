@@ -8,12 +8,9 @@ export default class TabNav {
   // Ativa a tab de acordo com o index
   activeTab(index) {
     this.tabContent.forEach((element) => {
-      // ERRO 1: Faltava o "this." antes de activeClass (causava ReferenceError)
       element.classList.remove(this.activeClass);
     });
 
-    // ERRO 2: Faltava o "this." antes de tabContent e antes de activeClass
-    // (Removi a lógica do "dataset.anime" que não existia na sua versão funcional)
     this.tabContent[index].classList.add(this.activeClass);
   }
 
