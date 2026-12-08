@@ -37,9 +37,10 @@ modal.init();
 
 // Tooltip
 
-import initTooltip from "./modules/tooltip.js";
+import Tooltip from "./modules/tooltip.js";
 
-initTooltip();
+const tooltip = new Tooltip("[data-tooltip]");
+tooltip.init();
 
 // Dropdown Menu
 
