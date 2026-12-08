@@ -26,9 +26,14 @@ tabNav.init();
 
 // Modal / Login
 
-import initModal from "./modules/modal.js";
+import Modal from "./modules/modal.js";
 
-initModal();
+const modal = new Modal(
+  '[data-modal="abrir"]',
+  '[data-modal="fechar"]',
+  '[data-modal="container"]',
+);
+modal.init();
 
 // Tooltip
 
