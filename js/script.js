@@ -3,13 +3,11 @@
 import ScrollSuave from "./modules/scroll-suave.js";
 
 const scrollSuave = new ScrollSuave('.js-menu a[href^="#"]');
-
 scrollSuave.init();
 
 // Animação ao Scroll
 
 import initScrollAnima from "./modules/scroll-animacao.js";
-
 initScrollAnima();
 
 // Accordion List
@@ -17,14 +15,14 @@ initScrollAnima();
 import Accordion from "./modules/accordion.js";
 
 const accordion = new Accordion(".js-accordion dt");
-
 accordion.init();
 
 // Animal tab
 
-import initTabNav from "./modules/tabnav.js";
+import TabNav from "./modules/tabnav.js";
 
-initTabNav();
+const tabNav = new TabNav(".js-tabmenu li", ".js-tabcontent section");
+tabNav.init();
 
 // Modal / Login
 

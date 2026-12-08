@@ -1,17 +1,31 @@
-export default function initTabNav() {
-  const tabMenu = document.querySelectorAll(".js-tabmenu li");
-  const tabContent = document.querySelectorAll(".js-tabcontent section");
-
-  function activeTab(index) {
-    tabContent.forEach((element) => element.classList.remove("ativo"));
-    tabContent[index].classList.add("ativo");
+export default class TabNav {
+  constructor(menu, content) {
+    this.tabMenu = document.querySelectorAll(menu);
+    this.tabContent = document.querySelectorAll(content);
+    this.activeClass = "ativo";
   }
 
-  if (tabMenu.length && tabContent) {
-    tabContent[0].classList.add("ativo");
+  // Ativa a tab de acordo com o index
+  activeTab(index) {
+    this.tabContent.forEach((element) => {
+      element.classList.remove(this.activeClass);
+    });
+    this.tabContent[index].classList.add(this.activeClass);
+  }
 
-    tabMenu.forEach((itemMenu, index) =>
-      itemMenu.addEventListener("click", () => activeTab(index)),
-    );
+  // Adiciona os eventos nas tabs
+  addTabNavEvent() {
+    this.tabMenu.forEach((itemMenu, index) => {
+      itemMenu.addEventListener("click", () => this.activeTab(index));
+    });
+  }
+
+  init() {
+    if (this.tabMenu.length && this.tabContent.length) {
+      // Ativar o primeiro item
+      this.activeTab(0);
+      this.addTabNavEvent();
+    }
+    return this;
   }
 }
